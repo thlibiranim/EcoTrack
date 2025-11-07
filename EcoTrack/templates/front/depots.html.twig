@@ -1,0 +1,39 @@
+{% extends 'base_front.html.twig' %}
+
+{% block title %}Dépôts - EcoTrack{% endblock %}
+
+{% block body %}
+<section class="container mt-5">
+    <h2 class="text-center mb-4">♻️ Points de Dépôt & Centres de Recyclage</h2>
+
+    <p class="text-center mb-5">Trouvez les points de collecte les plus proches de chez vous.</p>
+
+    <!-- Exemple d'affichage simple (tu pourras remplacer par une carte plus tard) -->
+    <table class="table table-hover text-center">
+        <thead class="table-success">
+            <tr>
+                <th>Nom du Point</th>
+                <th>Adresse</th>
+                <th>Type de Déchets Acceptés</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Centre Municipal de Recyclage</td>
+                <td>Ariana - Centre ville</td>
+                <td>Plastique, Papier, Métal</td>
+            </tr>
+            <tr>
+                <td>Point de Collecte Mobile</td>
+                <td>Manar 2</td>
+                <td>Plastique uniquement</td>
+            </tr>
+            <tr>
+                <td>Association Green Youth</td>
+                <td>Lac 1</td>
+                <td>Piles, Verre, Papier</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+{% endblock %}

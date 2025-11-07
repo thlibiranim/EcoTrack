@@ -1,0 +1,45 @@
+{% extends 'base_front.html.twig' %}
+
+{% block title %}Contact - EcoTrack{% endblock %}
+
+{% block body %}
+<section class="container mt-5">
+
+    <h2 class="text-center mb-4">📞 Contactez-nous</h2>
+
+    <p class="text-center mb-5">Vous avez une question, une suggestion ou une remarque ? Nous serions ravis d’échanger avec vous.</p>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <form class="row g-3">
+                <div class="col-12">
+                    <label class="form-label">Nom complet</label>
+                    <input type="text" class="form-control" placeholder="Votre nom">
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="exemple@gmail.com">
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">Votre Message</label>
+                    <textarea class="form-control" rows="4" placeholder="Écrivez votre message..."></textarea>
+                </div>
+
+                <div class="col-12 text-center mt-3">
+                    <button type="submit" class="btn btn-success px-4">Envoyer</button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <p><strong>Email :</strong> eco-track@esprit.tn</p>
+        <p><strong>Adresse :</strong> Ariana, Tunisie</p>
+    </div>
+
+</section>
+{% endblock %}

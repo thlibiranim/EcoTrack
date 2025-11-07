@@ -1,0 +1,49 @@
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Événements - EcoTrack{% endblock %}
+
+{% block body %}
+<section class="container mt-5">
+    <h2 class="text-center mb-4">🌍 Événements Écologiques</h2>
+
+    <p class="text-center mb-5">
+        Découvrez les actions écologiques organisées dans votre région.
+    </p>
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+                <img src="{{ asset('assets/front/img/event1.jpg') }}" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Nettoyage de plage</h5>
+                    <p class="card-text">Participez à une journée de nettoyage pour protéger notre littoral.</p>
+                    <a href="#" class="btn btn-success">Voir plus</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+                <img src="{{ asset('assets/front/img/event2.jpg') }}" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Plantation d'arbres</h5>
+                    <p class="card-text">Contribuez à la reforestation en plantant un arbre près de chez vous.</p>
+                    <a href="#" class="btn btn-success">Voir plus</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+                <img src="{{ asset('assets/front/img/event3.jpg') }}" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Sensibilisation scolaire</h5>
+                    <p class="card-text">Aidez à sensibiliser les élèves à l'écologie et au recyclage.</p>
+                    <a href="#" class="btn btn-success">Voir plus</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

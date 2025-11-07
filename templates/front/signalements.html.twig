@@ -1,0 +1,48 @@
+{% extends 'front/base_front.html.twig' %}
+
+{% block title %}Signalements - EcoTrack{% endblock %}
+
+{% block body %}
+<section class="container mt-5">
+
+    <h2 class="text-center mb-4">🚨 Signaler un Problème Environnemental</h2>
+
+    <p class="text-center mb-5">
+        Vous avez repéré un dépôt sauvage, une pollution ou un acte nuisible à l’environnement ?
+        Remplissez ce formulaire pour alerter les autorités locales.
+    </p>
+
+    <form class="row g-3 mx-auto" style="max-width: 700px;">
+        <div class="col-md-6">
+            <label class="form-label">Votre Nom</label>
+            <input type="text" class="form-control" placeholder="Votre nom complet">
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="exemple@gmail.com">
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Lieu du problème</label>
+            <input type="text" class="form-control" placeholder="Ex: Ariana, Cité Ennasr...">
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Description</label>
+            <textarea class="form-control" rows="4" placeholder="Décrivez ce que vous avez observé..."></textarea>
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Photo (optionnel)</label>
+            <input type="file" class="form-control">
+        </div>
+
+        <div class="col-12 text-center mt-3">
+            <button type="submit" class="btn btn-danger px-4">Envoyer le signalement</button>
+        </div>
+    </form>
+
+
+</section>
+{% endblock %}
