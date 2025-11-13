@@ -1,0 +1,97 @@
+{# templates/back/base_back.html.twig #}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}EcoTrack Dashboard{% endblock %}</title>
+
+    {# CSS du template #}
+    <link rel="stylesheet" href="{{ asset('assets/css/nucleo-icons.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/nucleo-svg.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/soft-ui-dashboard.css') }}">
+
+    <style>
+        /* Sidebar et Navbar verte, même couleur que front (Bootstrap bg-success) */
+        .sidenav {
+            background-color: #198754 !important; /* Bootstrap bg-success */
+        }
+        .navbar-back {
+            background-color: #198754 !important; /* Navbar vert */
+        }
+        .nav-link.text-white, .navbar-brand {
+            color: #ffffff !important;
+        }
+        .nav-link.text-white:hover {
+            background-color: #157347 !important; /* vert un peu plus foncé au hover */
+        }
+    </style>
+</head>
+<body class="g-sidenav-show bg-gray-100">
+
+    {# Sidebar #}
+    <aside class="sidenav navbar navbar-vertical navbar-expand-xs border-0 border-radius-xl my-3 fixed-start" id="sidenav-main">
+        <div class="sidenav-header">
+            <a class="navbar-brand m-0" href="{{ path('back_dashboard') }}">
+                <span class="ms-1 font-weight-bold text-white">EcoTrack Dashboard</span>
+            </a>
+        </div>
+        <hr class="horizontal light mt-0 mb-2">
+        <div class="collapse navbar-collapse w-auto" id="sidenav-collapse-main">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="{{ path('app_front_evenements') }}">
+                        <span class="nav-link-text ms-1">Événements</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="{{ path('app_front_depots') }}">
+                        <span class="nav-link-text ms-1">Dépôt</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="{{ path('app_front_signalements') }}">
+                        <span class="nav-link-text ms-1">Signaler</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="{{ path('app_front_contact') }}">
+                        <span class="nav-link-text ms-1">Contact</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">
+                        <span class="nav-link-text ms-1">Compte</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </aside>
+
+    {# Main content #}
+    <main class="main-content position-relative max-height-vh-100 h-100 border-radius-lg">
+        {# Navbar verte #}
+        <nav class="navbar navbar-main navbar-expand-lg px-0 mx-4 shadow-none border-radius-xl navbar-back">
+            <div class="container-fluid py-1 px-3">
+                <nav aria-label="breadcrumb">
+                    <h6 class="font-weight-bolder mb-0">{% block page_title %}Dashboard{% endblock %}</h6>
+                </nav>
+            </div>
+        </nav>
+
+        {# Contenu spécifique à chaque page #}
+        <div class="container-fluid py-4">
+            {% block body %}{% endblock %}
+        </div>
+    </main>
+
+    {# JS du template #}
+    <script src="{{ asset('assets/js/core/popper.min.js') }}"></script>
+    <script src="{{ asset('assets/js/core/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('assets/js/plugins/perfect-scrollbar.min.js') }}"></script>
+    <script src="{{ asset('assets/js/plugins/smooth-scrollbar.min.js') }}"></script>
+    <script src="{{ asset('assets/js/soft-ui-dashboard.min.js') }}"></script>
+
+    {% block javascripts %}{% endblock %}
+</body>
+</html>
